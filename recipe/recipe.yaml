@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.2"
+  version: "0.4.3"
 
 recipe:
   name: soapysdr-module-uhd-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/pothosware/SoapyUHD/archive/soapy-uhd-${{ version }}.tar.gz
-  sha256: 425c38e77a217d40e1643a8e3570b8614b77e16d9342798de6c3ac81998f5bc7
+  sha256: a726021d04c4060e1503f79b1a3b07770cdf2490dd6c651bfc2e047ad5846ffa
 
 build:
   number: 0
