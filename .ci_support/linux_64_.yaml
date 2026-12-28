@@ -17,7 +17,7 @@ docker_image:
 libboost_devel:
 - '1.90'
 soapysdr:
-- '0.8'
+- '0.9'
 target_platform:
 - linux-64
 uhd:

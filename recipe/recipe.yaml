@@ -12,7 +12,7 @@ source:
   sha256: a726021d04c4060e1503f79b1a3b07770cdf2490dd6c651bfc2e047ad5846ffa
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - staging:
